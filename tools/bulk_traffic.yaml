@@ -1,0 +1,36 @@
+identity:
+  name: bulk_traffic
+  author: vaneform
+  label:
+    en_US: Bulk Lookup Traffic (Up to 100 Domains)
+    zh_Hans: 批量查询域名流量（最多 100 个）
+description:
+  human:
+    en_US: Query estimated monthly visits, top countries, and channel mix for 1 to 100 domains in one request with automatic same-UTC-month deduplication.
+    zh_Hans: 单次请求批量查询 1 至 100 个域名的月访问量估算、主要国家与渠道分布，自动按 UTC 同月去重不重复扣费。
+  llm: Batch look up monthly website traffic estimates for 1 to 100 comma- or newline-separated domains via POST /api/v1/traffic/bulk.
+parameters:
+- name: domains
+  type: string
+  required: true
+  label:
+    en_US: Domains
+    zh_Hans: 域名列表
+  human_description:
+    en_US: Comma- or newline-separated list of 1 to 100 domains (e.g. stripe.com, linear.app).
+    zh_Hans: 逗号或换行分隔的 1 至 100 个域名（例如 stripe.com, linear.app）。
+  form: llm
+  llm_description: Comma- or newline-separated list of 1 to 100 public domain names.
+- name: idempotency_key
+  type: string
+  required: false
+  label:
+    en_US: Idempotency Key
+    zh_Hans: 幂等键（可选）
+  human_description:
+    en_US: Optional 1-128 character ASCII key to safely deduplicate retries for 7 days.
+    zh_Hans: 可选 1-128 位 ASCII 幂等键，7 天内重试不重复扣费。
+  form: form
+extra:
+  python:
+    source: tools/bulk_traffic.py

@@ -1,0 +1,34 @@
+identity:
+  author: vaneform
+  name: vaneform
+  label:
+    en_US: Vaneform
+    zh_Hans: Vaneform
+  description:
+    en_US: Website traffic estimates, traffic sources, top countries, 100-domain bulk traffic lookups, and cached domain intelligence snapshots with dated confidence labels.
+    zh_Hans: 网站月访问量估算、流量渠道分布、主要国家来源、100 域名批量查询与缓存域名档案快照，均附观测日期与置信度。
+  icon: icon.png
+  tags:
+    - search
+    - utilities
+credentials_for_provider:
+  vaneform_api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: Vaneform API Key
+      zh_Hans: Vaneform API 密钥
+    placeholder:
+      en_US: vf_live_...
+      zh_Hans: vf_live_...
+    help:
+      en_US: Generate a free API key (100 monthly credits included, no card required) in your Vaneform account API settings.
+      zh_Hans: 在 Vaneform 控制台免费创建 API 密钥（每月含 100 免费额度，无需绑卡）。
+    url: https://vaneform.com/account/api
+tools:
+  - tools/lookup_traffic.yaml
+  - tools/bulk_traffic.yaml
+  - tools/get_domain.yaml
+extra:
+  python:
+    source: provider/vaneform.py

@@ -1,0 +1,36 @@
+identity:
+  name: get_domain
+  author: vaneform
+  label:
+    en_US: Get Domain Snapshot
+    zh_Hans: 获取域名智能快照
+description:
+  human:
+    en_US: Read cached scale estimates, WHOIS/RDAP registry facts, public site profile, and global popularity ranks with observation dates and confidence labels.
+    zh_Hans: 读取域名的缓存流量规模、WHOIS/RDAP 注册信息、公开站点档案与热门度排名（含观测日期与置信度）。
+  llm: Read a cached multi-family domain intelligence snapshot (scale, registry/RDAP, profile, popularity) via GET /api/v1/domains/{domain}.
+parameters:
+- name: domain
+  type: string
+  required: true
+  label:
+    en_US: Domain
+    zh_Hans: 域名
+  human_description:
+    en_US: Public domain to read from cache (e.g. cloudflare.com).
+    zh_Hans: 需要查询的公开域名（例如 cloudflare.com）。
+  form: llm
+  llm_description: Public hostname to inspect, e.g. cloudflare.com.
+- name: include
+  type: string
+  required: false
+  label:
+    en_US: Include Families
+    zh_Hans: 包含字段组（可选）
+  human_description:
+    en_US: Optional comma-separated families (default scale,registry,profile,popularity).
+    zh_Hans: 可选逗号分隔字段组（默认 scale,registry,profile,popularity）。
+  form: form
+extra:
+  python:
+    source: tools/get_domain.py
