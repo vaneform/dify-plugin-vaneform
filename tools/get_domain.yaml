@@ -6,9 +6,9 @@ identity:
     zh_Hans: 获取域名智能快照
 description:
   human:
-    en_US: Read cached scale estimates, WHOIS/RDAP registry facts, public site profile, and global popularity ranks with observation dates and confidence labels.
-    zh_Hans: 读取域名的缓存流量规模、WHOIS/RDAP 注册信息、公开站点档案与热门度排名（含观测日期与置信度）。
-  llm: Read a cached multi-family domain intelligence snapshot (scale, registry/RDAP, profile, popularity) via GET /api/v1/domains/{domain}.
+    en_US: Read monthly traffic estimates, WHOIS/RDAP registry facts, public site profile, and global popularity ranks with observation dates and confidence labels.
+    zh_Hans: 读取月访问量、WHOIS/RDAP 注册信息、站点档案与排名。优先读取缓存，按需补查月访问量和注册信息。
+  llm: Read a domain snapshot via GET /api/v1/domains/{domain}. Free and Pro check cached data first. When requested, missing monthly visits and missing or expired registration records are checked independently. Requests that include `scale` or `registry` use `cache_first`. Other fields alone use `cache_only`. For partial results check scale.visits. Leave unavailable visits blank.
 parameters:
 - name: domain
   type: string
@@ -17,7 +17,7 @@ parameters:
     en_US: Domain
     zh_Hans: 域名
   human_description:
-    en_US: Public domain to read from cache (e.g. cloudflare.com).
+    en_US: Public domain to look up (e.g. cloudflare.com).
     zh_Hans: 需要查询的公开域名（例如 cloudflare.com）。
   form: llm
   llm_description: Public hostname to inspect, e.g. cloudflare.com.

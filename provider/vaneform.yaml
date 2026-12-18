@@ -5,8 +5,8 @@ identity:
     en_US: Vaneform
     zh_Hans: Vaneform
   description:
-    en_US: Website traffic estimates, traffic sources, top countries, 100-domain bulk traffic lookups, and cached domain intelligence snapshots with dated confidence labels.
-    zh_Hans: 网站月访问量估算、流量渠道分布、主要国家来源、100 域名批量查询与缓存域名档案快照，均附观测日期与置信度。
+    en_US: Website traffic estimates, traffic sources, top countries, 100-domain bulk traffic lookups, and cache-first domain snapshots with dated confidence labels.
+    zh_Hans: 网站月访问量估算、流量渠道分布、主要国家来源、100 域名批量查询与按需补查的域名快照，均附观测日期与置信度。
   icon: icon.png
   tags:
     - search

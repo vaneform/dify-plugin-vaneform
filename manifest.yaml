@@ -6,8 +6,8 @@ label:
   en_US: Vaneform
   zh_Hans: Vaneform 网站流量分析
 description:
-  en_US: Query estimated monthly website visits, traffic sources, top countries, 100-domain bulk lookups, and cached domain intelligence snapshots with observation dates and confidence labels.
-  zh_Hans: 查询任意公开域名的月访问量估算、流量来源渠道、主要国家分布、最多 100 域名批量查询以及域名快照信息，附带观测日期与置信度标注。
+  en_US: Query estimated monthly website visits, traffic sources, top countries, 100-domain bulk lookups, and cache-first domain snapshots with observation dates and confidence labels.
+  zh_Hans: 查询任意公开域名的月访问量估算、流量来源渠道、主要国家分布、最多 100 域名批量查询以及优先使用缓存的域名快照，附带观测日期与置信度标注。
 icon: icon.png
 created_at: "2026-12-16T00:00:00Z"
 resource:
